@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>E-store</title>
+        <link rel="icon" type="image/png" href="images/logo.png">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+        <script src="https://use.fontawesome.com/d79a9c14ef.js"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!--Custom Css-->
+        <link rel="stylesheet" href="css/style.css">
+
+        <!--End of Custom Css-->
+         
+     
+    </head>
+
+    <body>
+        <!--Navigation bar-->
+        <nav class="navbar sticky-top navbar-expand-lg navbar-dark navbar-custom">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.png" class="logo">LuxeForm
+
+                </a>
+                <!--toggle button-->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <!--end of toggle button-->
+
+                <!--Nav-links container-->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="product.html">Products</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact_us.html">Contact us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="wishlist.html">
+                            <i class="fa fa-heart-o" aria-hidden="true"></i>Wishlist
+                            <span class="badge bg-danger rounded-pill">0</span>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="cart.html">
+                            <i class="fa fa-shopping-cart" aria-hidden="true"></i>Cart
+                             <span class="badge bg-danger rounded-pill">0</span>
+                            </a>
+                        </li>
+
+                        
+
+                         <!--dropdown links-->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                 <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+                                 Account  
+                               
+                            </a>
+
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li>
+                                    <a class="dropdown-item" href="signin.html">Sign in</a>
+                                </li>
+
+                                <li><hr class="dropdown-divider"></li>
+
+                                <li>
+                                    <a class="dropdown-item" href="signup.html">Sign up</a>
+                                </li>
+
+                            </ul>
+                        </li>
+
+                        <!--end of dropdown links-->
+
+
+                    </ul>
+ 
+                </div>
+
+                <!--end of Nav-links container-->
+
+            </div>
+        
+
+        </nav>
+        <!--heading section-->
+
+        <!--Banner section-->
+        <section class="banner-section">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-9">
+                        <h2 class="banner-section-heading">
+                            <span style="color:red;"><i class="fa fa-heart" aria-hidden="true"></i></span> <b>My Wishlist</b> 
+                        </h2>
+
+                        <P>Your favorite items, all in one place. Save products
+                            for later and never miss out on what you love!
+
+                        </P>
+                    </div>
+                    <div class="col-sm-3">
+                        
+                        <button type="button" class="btn btn-outline-primary banner-section-button">
+                            <i class="fa fa-share-alt" aria-hidden="true"></i> Share Wishlist
+                        </button>
+                        
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+        <!--End of banner section-->
+
+
+        <!--Products-->
+
+        <section class="featured-products py-5 wishlist-section">
+           <div class="container text-center">
+
+            <div class="row g-4 id=featuredProducts">
+                <!--the products-->
+                <!--ONE-->
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/headphones.avif" class="card-img-top" alt="Premium Wireless Headphones">
+                        <div class="position-absolute top-0 end-0 p-2">
+                            <span class="badge bg-danger">New</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <a href="#" class="product-title">Premium Wireless Headphones</a>
+                            </h5>
+                            <p class="product-description">High-quality wireless headphones with active noise cancellation and 30-hour battery life. Premium sound quality with deep bass and crystal-clear highs.</p>
+                            <div class="product-rating mb-2">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-half-o" aria-hidden="true"></i>>
+  
+                                <small class="text-muted">(4.5)</small>
+                            </div>
+                            <div class="product-price mb-3">$299.99</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-add-cart btn-button" onclick="addItem(1)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button><br><br>
+                                <button class="btn btn-outline-secondary">
+                                    <i class="fa fa-trash" aria-hidden="true"></i> Remove
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--TWO-->
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/denim_jeans.webp" class="card-img-top" alt="Denim jeans">
+                        <div class="position-absolute top-0 end-0 p-2">
+                            <span class="badge bg-danger">New</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <a href="#" class="product-title">Denim jeans</a>
+                            </h5>
+                            <p class="product-description">Classic fit denim jeans with stretch comfort.</p>
+                            <div class="product-rating mb-2">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-half-o" aria-hidden="true"></i>
+                                <small class="text-muted">(4.5)</small>
+                            </div>
+                            <div class="product-price mb-3">$69.99</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-add-cart btn-button" onclick="cart.addItem(1)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <br><br>
+                                <button class="btn btn-outline-secondary">
+                                    <i class="fa fa-trash" aria-hidden="true"></i> Remove
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--THREE-->
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/leather_jacket.webp" class="card-img-top" alt="Stylish leather jacket">
+                        <div class="position-absolute top-0 end-0 p-2">
+                            <span class="badge bg-danger">New</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <a href="#" class="product-title">Stylish leather jacket</a>
+                            </h5>
+                            <p class="product-description">Genuine leather jacket with modern styling and premium finish.</p>
+                            <div class="product-rating mb-2">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-half-o" aria-hidden="true"></i>
+                                <small class="text-muted">(4.5)</small>
+                            </div>
+                            <div class="product-price mb-3">$149.99</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-add-cart btn-button" onclick="cart.addItem(1)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <br><br>
+                                <button class="btn btn-outline-secondary">
+                                    <i class="fa fa-trash" aria-hidden="true"></i> Remove
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--FOUR-->
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/laptop_stand.jpg" class="card-img-top" alt="Quality laptop stand">
+                        <div class="position-absolute top-0 end-0 p-2">
+                            <span class="badge bg-danger">New</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <a href="#" class="product-title">Quality laptop stand</a>
+                            </h5>
+                            <p class="product-description">Adjustable aluminum laptop stand for better ergonomics.</p>
+                            <div class="product-rating mb-2">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-half-o" aria-hidden="true"></i> 
+                                <small class="text-muted">(4.5)</small>
+                            </div>
+                            <div class="product-price mb-3">$39.99</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-add-cart btn-button" onclick="cart.addItem(1)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <br><br>
+                                <button class="btn btn-outline-secondary">
+                                    <i class="fa fa-trash" aria-hidden="true"></i> Remove
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--FIVE-->
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/running_shoes.jpg" class="card-img-top" alt="Durable running shoes">
+                        <div class="position-absolute top-0 end-0 p-2">
+                            <span class="badge bg-danger">New</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <a href="#" class="product-title">Durable running shoes</a>
+                            </h5>
+                            <p class="product-description">Professional running shoes with advanced cushioning technology.</p>
+                            <div class="product-rating mb-2">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <small class="text-muted">(4.9)</small>
+                            </div>
+                            <div class="product-price mb-3">$89.99</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-add-cart btn-button" onclick="cart.addItem(1)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                                <br><br>
+                                <button class="btn btn-outline-secondary">
+                                    <i class="fa fa-trash" aria-hidden="true"></i> Remove
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                
+                
+            </div>
+
+            </div><br><br>
+            
+           
+
+           </div>
+
+ 
+        </section>
+
+        <section class="wishlist-summary-section bg-light">
+            <div class="container" style="background-color: white;padding-top: 20px;border-radius: 10px;">
+                <div class="row">
+                    <div class="col-sm-9">
+                        <h4>Wishlist Summary</h4>
+                        <p>5 items in your wishlist</p>
+                    </div>
+                    <div class="col-sm-3">
+                        <button class="btn btn-outline-danger"><i class="fa fa-trash" aria-hidden="true"></i> Clear All</button>
+                        <button class="btn btn-add-cart btn-button wishlist-summary-button" onclick="cart.addItem(1)">
+                                    <i class="bi bi-cart-plus"></i> Add to Cart
+                                </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    
+
+    <!--footer-->
+        <footer class="footer text-white pt-5 pb-4">
+            <div class="container">
+                <div class="row">
+
+                    <!--brand-->
+                    <div class="col-md-4">
+                        <h4 class="fw-bold">Luxeform</h4>
+                            <p>Your premium shopping destination for luxury products</p>
+                        
+                        
+                         <div class="d-flex gap-3 fs-5">
+                            <button class="btn btn-outline-primary footer-btn"><i class="fa fa-facebook-official footer-contact-logo" aria-hidden="true"></i></button>
+                            <button class="btn btn-outline-primary footer-btn"><i class="fa fa-twitter-square footer-contact-logo" aria-hidden="true"></i></button>
+                            <button class="btn btn-outline-primary footer-btn"><i class="fa fa-instagram footer-contact-logo" aria-hidden="true"></i></button>
+                            <button class="btn btn-outline-primary footer-btn"><i class="fa fa-youtube-play footer-contact-logo" aria-hidden="true"></i></button>
+                        </div>
+                    </div>
+                    <!--links-->
+                    <div class="col-md-4">
+                        <h4 class="fw-bold">Quick links</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="white-link" >Home</a></li>
+                            <li><a href="#" class="white-link" >Products</a></li>
+                            <li><a href="#" class="white-link" >About</a></li>
+                            <li><a href="#" class="white-link" >Content</a></li>
+                        </ul>
+                    </div>
+                    <!--contacts-->
+                    <div class="col-md-4">
+                        <h4 class="fw-bold">Contact Info</h4>
+                        <p><span><i class="fa fa-envelope" aria-hidden="true"></i></span> info@luxeform.com</p>
+                        <p><span><i class="fa fa-phone-square" aria-hidden="true"></i></span> +1 (555) 123-4567</p>
+                        <p><span><i class="fa fa-map-pin" aria-hidden="true"></i></span> 123 Luxury Lane, NY 10001</p>
+                    
+                
+                        <div class="text-center pt-3 mt-3 border-top">
+                            <span><i class="fa fa-copyright" aria-hidden="true"></i></span> 2024 LuxeForm. All rights reserved.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </footer>
+
+        
+
+
+    </body>
+</html>  

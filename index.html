@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>E-store</title>
+        <link rel="icon" type="image/png" href="images/logo.png">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js" integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+        <script src="https://use.fontawesome.com/d79a9c14ef.js"></script>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <!--Custom Css-->
+        <link rel="stylesheet" href="css/style.css">
+
+        <!--End of Custom Css-->
+         
+     
+    </head>
+
+    <body>
+        <!--Navigation bar-->
+        <nav class="navbar sticky-top navbar-expand-lg navbar-dark navbar-custom">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.png" class="logo">LuxeForm
+
+                </a>
+                <!--toggle button-->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+                </button>
+                <!--end of toggle button-->
+
+                <!--Nav-links container-->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="index.html">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">About us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="product.html">Products</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="contact_us.html">Contact us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="wishlist.html">
+                            <i class="fa fa-heart-o" aria-hidden="true"></i>Wishlist
+                            <span class="badge bg-danger rounded-pill">0</span>
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="cart.html">
+                            <i class="fa fa-shopping-cart" aria-hidden="true"></i>Cart
+                             <span class="badge bg-danger rounded-pill">0</span>
+                            </a>
+                        </li>
+
+                        
+
+                        <!--dropdown links-->
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                 <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+                                 Account  
+                               
+                            </a>
+
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                <li>
+                                    <a class="dropdown-item" href="signin.html">Sign in</a>
+                                </li>
+
+                                <li><hr class="dropdown-divider"></li>
+
+                                <li>
+                                    <a class="dropdown-item" href="signup.html">Sign up</a>
+                                </li>
+
+                            </ul>
+                        </li>
+
+                        <!--end of dropdown links-->
+
+
+                    </ul>
+ 
+                </div>
+
+                <!--end of Nav-links container-->
+
+            </div>
+        
+
+        </nav>
+
+
+        <!--End of navigation bar-->
+        <!--carousel section-->
+        <!--left side-->
+        <section class="hero-section">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                        <div class="welcomeText">
+                            <h1 class="fw-bold">Welcome to LuxeForm</h1>
+                            <p>Discover premium products at unbeatable prices.
+                                 Shop with confidence and enjoy fast delivery!</p>
+
+                            <a href="#">
+                                <button class="btn btn-light">Shop Now</button>
+                            </a>
+
+                            <a href="#">
+                                <button class="btn btn-outline-light">Learn More</button>
+                            </a>
+                        </div>
+                    </div>
+                    <!--Right side-->
+                    <div class="col-lg-6">
+                        <div class="carousel-card">
+
+                                <!--carousel container-->
+                                
+                            <div id="herocarousel" class="carousel slide" data-bs-ride="carousel">
+                                <div class="carousel-indicators">
+                                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                                </div>
+                                <div class="carousel-inner">
+                                    <div class="carousel-item active">
+                                    <img src="images/laptop_stand.jpg" class="d-block w-100" alt="Laptop stand">
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h5>Brand new laptops</h5>
+                                        <p>Experience seamless speed, stunning visuals, and all-day battery life in one sleek, powerful laptop.</p>
+                                    </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                    <img src="images/leather_jacket.webp" class="d-block w-100" alt="Leather jacket">
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h5>Excellent quality wear</h5>
+                                        <p>Timeless leather jacket that blends bold style, premium comfort, and effortless confidence.</p>
+                                    </div>
+                                    </div>
+                                    <div class="carousel-item">
+                                    <img src="images/headphones.avif" class="d-block w-100" alt="Headphones">
+                                    <div class="carousel-caption d-none d-md-block">
+                                        <h5>Quality headphones</h5>
+                                        <p>Experience powerful sound in all-day comfort.</p>
+                                    </div>
+                                    </div>
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                                            
+                                                
+                        </div>                
+                                            
+
+
+
+                    </div>
+
+
+                </div>
+
+            </div>
+   
+
+        </section>
+
+        <!--end of carousel section-->
+        <!--Cards-->
+        <section class="shippingSection bg-light">
+            <div class="container">
+                <div class="row">
+
+
+                    <div class="col-sm-4">
+                        <div class="card shippingSectionCard">
+                            <div class="card-body">
+
+                                <center>
+                                    <button class="btn shippingSectionBtn">
+                                        <i class="fa fa-truck" aria-hidden="true"></i>
+                                    </button>
+                                    <h3>Free Shipping</h3>
+                                    <p>Free Shipping on orders over $100</p>
+                                       
+                                </center>
+                            </div>
+                        </div>
+                  
+                     </div>
+
+                     <div class="col-sm-4">
+                        <div class="card shippingSectionCard">
+                            <div class="card-body">
+
+                                <center>
+                                    <button class="btn shippingSectionBtn">
+                                        <i class="fa fa-lock" aria-hidden="true"></i>
+                                    </button>
+                                    <h3>Secure Payment</h3>
+                                    <p>100% secure payment process</p>
+
+                                </center>
+                            </div>
+                        </div>
+                  
+                     </div>
+
+
+                    <div class="col-sm-4">
+                        <div class="card shippingSectionCard">
+                            <div class="card-body">
+
+                                <center>
+                                    <button class="btn shippingSectionBtn">
+                                        <i class="fa fa-refresh" aria-hidden="true"></i>
+                                    </button>
+                                    <h3>Easy Returns</h3>
+                                    <p>30-day return policy</p>
+                                       
+                                </center>
+                            </div>
+                        </div>
+                  
+                     </div>
+                                       
+
+
+
+                     
+
+
+                </div>
+            </div>
+
+        </section>
+        <!--categories section-->
+
+        <section class="categories py-5 bg-light">
+            <div class="container">
+                <div class="text-center">
+                    <h2 class="display-5 fw-bold">Shop by Category</h2>
+                    <p class="lead text-muted">Browse our wide range of premium products</p>
+
+                </div>
+               
+                <div class="row g-4">
+                    <!--electronics-->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-card p-5">
+                            <div class="card-body">
+                                <div class="category-icon text-center display-4">
+                                
+                                        <i class="fa fa-laptop" aria-hidden="true"></i>
+
+                                </div>
+                                    <h3>Electronics</h3>
+                                    <p class="text-muted">Latest gadgets & tech</p>
+                                
+                                
+                            </div>
+
+
+                        </div>
+
+                    </div>
+                    <!--fashion-->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-card p-5">
+                            <div class="card-body">
+                                <div class="category-icon text-center display-4">
+                                
+                                        <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+
+                                </div>
+                                    <h3>Fashion</h3>
+                                    <p class="text-muted">Trendy clothing & accessories</p>
+                                
+                                
+                            </div>
+
+
+                        </div>
+
+                    </div>
+                    
+                    <!--home-->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-card p-5">
+                            <div class="card-body">
+                                <div class="category-icon text-center display-4">
+                                
+                                        <i class="fa fa-home" aria-hidden="true"></i>
+
+                                </div>
+                                    <h3>Homes</h3>
+                                    <p class="text-muted">Beautiful home essential</p>
+                                
+                                
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                    
+                    <!--accesories-->
+                    <div class="col-md-3 col-sm-6">
+                        <div class="category-card p-5">
+                            <div class="card-body">
+                                <div class="category-icon text-center display-4">
+                                
+                                        <i class="fa fa-diamond" aria-hidden="true"></i>
+
+                                </div>
+                                    <h3>Accesories</h3>
+                                    <p class="text-muted">Premium lifestyle items</p>
+                                
+                                
+                            </div>
+
+
+                        </div>
+
+                </div>
+                
+            </div>
+
+           
+                     
+
+                        
+                
+            </div>
+
+        </section>
+
+        <!--featured products section-->
+
+        <section class="featured-products py-5">
+           <div class="container text-center">
+
+            <h1 class="display-5 fw-bold">Featured Products</h1>
+            <p class="text-muted mb-5">Check out our handpicked premium collection</p>
+            <div class="row g-4" id="featuredProducts">
+                <!--the products-->
+                <!--ONE-->
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/headphones.avif" class="card-img-top" alt="Premium Wireless Headphones">
+                        <div class="position-absolute top-0 end-0 p-2">
+                            <span class="badge bg-danger">New</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <a href="#" class="product-title">Premium Wireless Headphones</a>
+                            </h5>
+                            <p class="product-description">High-quality wireless headphones with active noise cancellation and 30-hour battery life. Premium sound quality with deep bass and crystal-clear highs.</p>
+                            <div class="product-rating mb-2" style="color:gold;">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-half-o" aria-hidden="true"></i>
+
+                                <small class="text-muted">(4.5)</small>
+                            </div>
+                            <div class="product-price mb-3">$299.99</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-add-cart btn-button" onclick="addItem(1)">
+                                    <i class="fa fa-cart-plus" aria-hidden="true"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--TWO-->
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/denim_jeans.webp" class="card-img-top" alt="Denim jeans">
+                        <div class="position-absolute top-0 end-0 p-2">
+                            <span class="badge bg-danger">New</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <a href="#" class="product-title">Denim jeans</a>
+                            </h5>
+                            <p class="product-description">Classic fit denim jeans with stretch comfort.</p>
+                            <div class="product-rating mb-2" style="color: gold;">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-half-o" aria-hidden="true"></i>
+                                <small class="text-muted">(4.5)</small>
+                            </div>
+                            <div class="product-price mb-3">$69.99</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-add-cart btn-button" onclick="cart.addItem(1)">
+                                    <i class="fa fa-cart-plus" aria-hidden="true"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--THREE-->
+                <div class="col-sm-6 col-md-4 col-lg-3">
+                    <div class="card product-card h-100">
+                        <img src="images/leather_jacket.webp" class="card-img-top" alt="Stylish leather jacket">
+                        <div class="position-absolute top-0 end-0 p-2">
+                            <span class="badge bg-danger">New</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">
+                                <a href="#" class="product-title">Stylish leather jacket</a>
+                            </h5>
+                            <p class="product-description">Genuine leather jacket with modern styling and premium finish.</p>
+                            <div class="product-rating mb-2" style="color: gold;">
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star" aria-hidden="true"></i>
+                                <i class="fa fa-star-half-o" aria-hidden="true"></i>
+                                <small class="text-muted">(4.5)</small>
+                            </div>
+                            <div class="product-price mb-3">$149.99</div>
+                            <div class="mt-auto">
+                                <button class="btn btn-add-cart btn-button" onclick="cart.addItem(1)">
+                                    <i class="fa fa-cart-plus" aria-hidden="true"></i> Add to Cart
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>    
+                
+                
+            </div>
+
+            </div><br><br>
+            
+            <center>
+                <button type="button" class="feature-button btn-button">
+                   <a href="#"> View all products</a>
+ 
+                </button>
+            </center>
+
+           </div>
+
+ 
+        </section>
+
+        <!--Special offers section-->
+
+        <section class="special-offers py-5">
+            <div class="container text-center">
+                <h1 class="display-5 fw-bold">Special Offers</h1>
+                <p class="lead text-muted">Limited time deals you don't want to miss</p>
+            </div>
+
+       
+            <div class="row g-4">
+                <!--to the left-->
+                <div class="col-md-6">
+                    <div class="card offerCard h-100">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-sm-8">
+                                    <h5>Summer Sale</h5>
+                                    <p>Get up to 50% off on selected items</p>
+                                    <p class="text-muted">Valid until end of month</p>
+                                </div>
+                                <div class="col-sm-4">
+
+                                    <div class="display-4 text-gradient offerSpecial">50% OFF</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!---to the right-->
+                <div class="col-md-6">
+                    <div class="card offerCard h-100">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-sm-8">
+                                    <h5>Free Shipping</h5>
+                                    <p>On all orders over $100</p>
+                                    <p class="text-muted">No code required</p>
+                                </div>
+                                <div class="col-sm-4">
+                                    <div class="display-4 text-gradient offerSpecial">FREE</div>
+
+                                </div>
+                                
+
+                        </div>
+                    </div>
+
+                </div>
+
+
+            </div>
+        </section>
+    </section>
+
+    <!--newsletter section-->
+
+        <section class="newsletterSection">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6">
+                       <h5 class="fw-bold">Stay Updated</h5>
+                       <p>Subscribe to our newsletter for exclusive offers and new product updates</p>
+                       <div class="d-flex gap-4 small mt-3">
+                            <span>
+                               <i class="fa fa-check-circle-o" aria-hidden="true"></i>Exclusive deals
+                            </span>
+
+                            <span>
+                               <i class="fa fa-check-circle-o" aria-hidden="true"></i>Early access
+                            </span>
+
+                            <span>
+                               <i class="fa fa-check-circle-o" aria-hidden="true"></i>No spam
+                            </span>
+
+
+                        </div><br>
+                      
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="d-flex gap-2 small mt-3">
+                            
+                            <input type="email" class="form-control" placeholder="Enter your email address" required>
+                            <button type="submit" class="btn btn-light">Subscribe</button>
+                        
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--footer-->
+        <footer class="footer text-white pt-5 pb-4">
+            <div class="container">
+                <div class="row">
+
+                    <!--brand-->
+                    <div class="col-md-4">
+                        <h4 class="fw-bold">Luxeform</h4>
+                            <p>Your premium shopping destination for luxury products</p>
+                        
+                        
+                        <div class="d-flex gap-3 fs-5">
+                            <button class="btn btn-outline-primary footer-btn"><i class="fa fa-facebook-official footer-contact-logo" aria-hidden="true"></i></button>
+                            <button class="btn btn-outline-primary footer-btn"><i class="fa fa-twitter-square footer-contact-logo" aria-hidden="true"></i></button>
+                            <button class="btn btn-outline-primary footer-btn"><i class="fa fa-instagram footer-contact-logo" aria-hidden="true"></i></button>
+                            <button class="btn btn-outline-primary footer-btn"><i class="fa fa-youtube-play footer-contact-logo" aria-hidden="true"></i></button>
+                        </div>
+                    </div>
+                    <!--links-->
+                    <div class="col-md-4">
+                        <h4 class="fw-bold">Quick links</h4>
+                        <ul class="list-unstyled">
+                            <li><a href="#" class="white-link" >Home</a></li>
+                            <li><a href="#" class="white-link" >Products</a></li>
+                            <li><a href="#" class="white-link" >About</a></li>
+                            <li><a href="#" class="white-link" >Content</a></li>
+                        </ul>
+                    </div>
+                    <!--contacts-->
+                    <div class="col-md-4">
+                        <h4 class="fw-bold">Contact Info</h4>
+                        <p><span><i class="fa fa-envelope" aria-hidden="true"></i></span> info@luxeform.com</p>
+                        <p><span><i class="fa fa-phone-square" aria-hidden="true"></i></span> +1 (555) 123-4567</p>
+                        <p><span><i class="fa fa-map-pin" aria-hidden="true"></i></span> 123 Luxury Lane, NY 10001</p>
+                    
+                
+                        <div class="text-center pt-3 mt-3 border-top">
+                            <span><i class="fa fa-copyright" aria-hidden="true"></i></span> 2024 LuxeForm. All rights reserved.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </footer>
+
+        
+
+
+    </body>
+</html> 
